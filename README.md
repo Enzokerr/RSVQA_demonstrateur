@@ -200,7 +200,7 @@ RSVQA/
 | [Izerkhef Rayan](https://github.com/izerkhefrayan) |
 | … |
 
-Encadrement : …
+Encadrement : ...
 
 ## Licence
 
